@@ -1,6 +1,7 @@
 export const messages: Record<string, (params?: Record<string, unknown>) => string> = {
-    'app.title': () => 'Store Admin',
-    'app.brand': () => 'Owner Panel',
+    'app.title': () => 'TeeOff Panel',
+    'app.brand': () => 'TeeOff',
+    'theme.dark': () => 'Dark mode',
     'nav.home': () => 'Home',
     'nav.login': () => 'Sign in',
     'nav.register': () => 'Register',

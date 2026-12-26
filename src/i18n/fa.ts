@@ -1,6 +1,7 @@
 export const messages: Record<string, (params?: Record<string, unknown>) => string> = {
-    'app.title': () => 'پنل فروشگاه',
-    'app.brand': () => 'پنل مالک',
+    'app.title': () => 'پنل TeeOff',
+    'app.brand': () => 'TeeOff',
+    'theme.dark': () => 'حالت تیره',
     'nav.home': () => 'خانه',
     'nav.login': () => 'ورود',
     'nav.register': () => 'ثبت‌نام',

@@ -1,0 +1,50 @@
+/* Generated from tokens.json. Run node generate-css.cjs to update. */
+:root {
+  --teeoff-brand-teal: #173D43;
+  --teeoff-brand-amber: #E8A23A;
+  --teeoff-brand-cream: #F8F6F1;
+}
+:root, [data-teeoff-theme="light"] {
+  --teeoff-bg: #F8F6F1;
+  --teeoff-surface: #FFFFFF;
+  --teeoff-subtle: #EDF2F0;
+  --teeoff-text: #173D43;
+  --teeoff-muted: #496168;
+  --teeoff-border: #D2DDDA;
+  --teeoff-control-border: #657E80;
+  --teeoff-action: #173D43;
+  --teeoff-on-action: #FFFFFF;
+  --teeoff-focus: #855200;
+  --teeoff-accent: #E8A23A;
+  --teeoff-on-accent: #173D43;
+  --teeoff-success: #176044;
+  --teeoff-success-bg: #E1F3E9;
+  --teeoff-error: #A62932;
+  --teeoff-error-bg: #FCE8E7;
+  --teeoff-warning: #714600;
+  --teeoff-warning-bg: #FFF0D4;
+  --teeoff-info: #245A87;
+  --teeoff-info-bg: #E5F1FC;
+}
+:root:has(.tee-theme-toggle:checked) {
+  --teeoff-bg: #10282D;
+  --teeoff-surface: #17383E;
+  --teeoff-subtle: #20464C;
+  --teeoff-text: #F8F6F1;
+  --teeoff-muted: #BDD0D0;
+  --teeoff-border: #36575C;
+  --teeoff-control-border: #91AAAC;
+  --teeoff-action: #F8F6F1;
+  --teeoff-on-action: #173D43;
+  --teeoff-focus: #E8A23A;
+  --teeoff-accent: #E8A23A;
+  --teeoff-on-accent: #173D43;
+  --teeoff-success: #A2E8BF;
+  --teeoff-success-bg: #193D31;
+  --teeoff-error: #FFB4B1;
+  --teeoff-error-bg: #48282C;
+  --teeoff-warning: #FFD28A;
+  --teeoff-warning-bg: #49371D;
+  --teeoff-info: #B0D7FF;
+  --teeoff-info-bg: #21394D;
+}
