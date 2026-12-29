@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="455" height="130" viewBox="0 0 455 130" role="img" aria-labelledby="title desc">
+  <title id="title">TeeOff primary logo, dark background primary logo, no tagline</title>
+  <desc id="desc">Horizontal TeeOff logo without tagline. The symbol follows golden-ratio proportions and aligns vertically with the wordmark.</desc>
+  <!-- Symbol frame: 100 by 61.8 units. Its width-to-height ratio is 1.618:1. -->
+  <g transform="translate(40 34) scale(0.9)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(0 -21.6) scale(1 1.349)">
+      <path d="M0 61.8H35.5V46.35H69.1V30.9H100" stroke="#F8F6F1" stroke-width="7.5"/>
+      <path d="M5 42.7C28.4 39.7 45.2 17.8 75.6 16" stroke="#E8A23A" stroke-width="4.6"/>
+    </g>
+  </g>
+  <text x="155" y="95" fill="#F8F6F1" font-family="Segoe UI, Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="-1.8">TeeOff</text>
+</svg>
